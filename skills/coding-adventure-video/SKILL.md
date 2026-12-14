@@ -39,7 +39,7 @@ description: 「コーディングアドベンチャー」風の長い解説動�
 | 5 | 事実の照合 | 台本を facts・journal・コードと1行ずつ照らす(別のサブエージェント)。直すのは事実だけ。構成に触れそうな所は司令塔に問いで出す | facts-check-N.md、script-N-fixed.md、changes-N.md、questions.md |
 | 6 | 絵の一覧 | 台本の素材欄から、既存・新規・撮り直し・長さ不足を一覧にし、見込み時間を出す | needs.md |
 | 7 | 絵と図解アニメ | 新規の絵・図解アニメ・章の扉を作る。数は計算スクリプトの結果から | build/shared/、explain-calc/ |
-| 8 | 声 | Google Cloud TTS(Chirp3-HD)でカットごとに。速さは試しの1カットで決めて全編同じ。whisper で聞き直して読みを直す | voice/*.wav、readings.json |
+| 8 | 声 | Gemini TTS の Orus で、まとまりごとに1回で合成してカットに切る(2026-12-14 から標準。production.md の「声」)。速さは全編同じ。whisper で聞き直して読みを直す | voice/*.wav、readings.json |
 | 9 | 粗い通し | 720p で組む(章・字幕・−14 LUFS)。1秒ごとのコマで機械検査+見る人の目の検査 | rough-*.mp4、check/ |
 | 10 | 区切り2 | 限定公開で**本人に見せる**。感想は原文のまま記録 | 本人の感想 |
 | 11 | 直し | 本人の感想を Gemini への直しの依頼に原文で渡す(台本に関わる所)。絵の側のずれ・ぶつ切り・字の位置は担当が直す | out-3-revise 等、rough-s3r… |
