@@ -14,6 +14,7 @@ description: 「コーディングアドベンチャー」風の長い解説動�
 - 公開: `/Users/ioijoi/ghq/github.com/myuon/machine-videos/harness/RULES.md`、`income-harness/rules/conduct.md` の「公開前の検査」
 
 詳細は references に分けた:
+- `references/owner-video-preferences.md` — 本人の動画の好み(原文)。作り始める前に読む
 - `references/gemini-handoff.md` — Gemini に構成・台本を書かせる流れ、渡す資料、プロンプトの型、照合
 - `references/production.md` — 記録、計算機の守り(lock.sh)、図解アニメ、声(TTS)、組み立て、検査の技術手順
 - `references/owner-feedback.md` — 本人の過去の感想(良かった・だめだった)と、材料に出てくる失敗の一覧
